@@ -1,8 +1,14 @@
 {
-  "watchFolder": "C:\\Users\\mahaj\\OneDrive\\Documents\\WatchFolder",
-  "logFile": "C:\\Users\\mahaj\\Downloads\\fileflow\\engine\\FileFlow.log",
+  "watchFolder": "C:\\Users\\dell\\Downloads\\watchfolder",
+  "logFile": "C:\\Users\\dell\\Downloads\\fileflow\\FileFlow.log",
   "libreOfficePath": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+
+  "pdfToDocxOutputFolder": "C:\\Users\\dell\\Downloads\\converted_from_pdf",
+  "processedPdfFolder": "C:\\Users\\dell\\Downloads\\processed_pdfs",
+  "processedDocxFolder": "C:\\Users\\dell\\Downloads\\processed_docx",
+  "failedFolder": "C:\\Users\\dell\\Downloads\\watchfolder\\failed",
+
+  "scanIntervalSec": 60,
   "maxRetries": 5,
-  "retryDelaySec": 5,
-  "scanIntervalSec": 15
+  "retryDelaySec": 5
 }
